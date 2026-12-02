@@ -11,7 +11,7 @@ These were done through the Cloudflare and GitHub connectors:
   * Every other branch: `npm run build`, then `npx wrangler preview` (a preview URL per branch)
   * workers.dev address: `https://thehummingbirdnest.henrymm.workers.dev` (marked `noindex` so it never competes with the real domain in Google)
   * Workers KV namespace **thehummingbirdnest-instagram** (binding `INSTAGRAM`) and a cron trigger every three hours, both set in `wrangler.jsonc`, for the Instagram feed (section 5)
-* **Zone `thehummingbirdnest.org`** added to Cloudflare (again on 26 November 2026: the first copy was deleted because Cloudflare removes a free zone that stays **pending** for 28 days). It changes nothing until the nameservers are switched at GoDaddy, and must be switched by **24 December 2026** or Cloudflare deletes it again. The DNS was copied from GoDaddy, so email and the other services keep working, and the new site is already attached:
+* **Zone `thehummingbirdnest.org`** in Cloudflare, **active since 2 December 2026** (GoDaddy's nameservers now point to `kira.ns.cloudflare.com` and `viddy.ns.cloudflare.com`; the domain is still registered at GoDaddy). The site is live at **https://www.thehummingbirdnest.org**. The DNS was copied from GoDaddy, so email and the other services kept working:
 
   | Type | Name | Value | Purpose |
   | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ If Cloudflare starts building on push again by itself, delete `.github/workflows
 
 ## 2. Point the domain at Cloudflare (GoDaddy)
 
-This is the only step left to put the new site on the domain. Everything on the Cloudflare side is ready (see "Already set up").
+**Done on 2 December 2026.** Kept for reference, for example if the domain ever moves to another account.
 
 1. In GoDaddy, open **Domain Portfolio > thehummingbirdnest.org > DNS** and compare its records with the table above. If GoDaddy shows anything that is not in the table (other than the old `www` and `@` website records), add it in **Cloudflare > thehummingbirdnest.org > DNS > Records** first.
 2. Still in GoDaddy, check **DNSSEC** (on the same domain's settings). If it is on, turn it off first and wait for that to save; leaving it on while the nameservers change would stop the domain from resolving.
