@@ -23,7 +23,9 @@
  */
 
 // Where /edit sends the practice: the Blog posts screen of this site in Pages CMS.
-const EDITOR_URL = 'https://app.pagescms.org/henrymosk1011/thehummingbirdnest-website/main/collection/posts';
+// Pages CMS 3 puts the provider first in its addresses (/github/owner/repo/branch/...); the
+// old form without /github/ now shows "page not found".
+const EDITOR_URL = 'https://app.pagescms.org/github/henrymosk1011/thehummingbirdnest-website/main/collection/posts';
 
 // Google Analytics hosts are allowed ahead of time so analytics can be switched on
 // from site/config.mjs without touching this file. FormSubmit receives the contact form.
